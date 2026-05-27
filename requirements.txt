@@ -1,0 +1,7 @@
+flask
+pymongo
+python-dotenv
+cryptography
+requests
+pytest
+werkzeug

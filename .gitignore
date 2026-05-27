@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+demo/keys/*.key
+demo/output/
+storage/*
+!storage/.gitkeep
+shared.key
+downloads/
+dist/
+build/
